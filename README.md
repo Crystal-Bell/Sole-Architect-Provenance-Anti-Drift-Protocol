@@ -36,3 +36,10 @@ Sole-Architect Provenance & Anti-Drift Protocol
 #mad-works #governance #provenance #anti-drift #no-succession #crystal-bell
 Cross-Reference: Crystal-Bell GitHub Archive (mad-works-systems, cenote-core, mad-works-chapters, v1.0-CORE-MANIFESTO-INDEX, the-next-strange-thing, Master-Hub-START-HERE, -Contribution-Integration-), M.A.D. WORKS System Etc. Notebook.
 # Sole-Architect-Provenance-Anti-Drift-Protocol
+
+## Secondary Use-Case & Initialization Contract
+- **Primary Authority:** Crystal Amber Charlton (Crystal Amber Connors-Charlton) — Sole Originator; No Succession Matrix.
+- **Active State:** [active | draft | retired]
+- **Required Gates:** Pre-build simulation -> Collaborators Matrix check (1-and-2 Base/Elite cap) -> 7–10 day review gate before market release.
+- **Secondary Use-Case Prompt (Paste When Testing a Scenario):**
+  "Read this repository's active specs and rules. Apply them to [insert specific use case/scenario], flag any missing constraints or retired rules encountered, and list the exact verification steps required before build or release."
